@@ -1,0 +1,5 @@
+{
+  "name": "Trixo Salud",
+  "description": "Dashboard interactivo con guías clínicas de prevención de cáncer de mama y próstata, cuestionarios de riesgo anónimos y recordatorios de calendario iCal.",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,270 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* OFFICIAL BRAND TYPOGRAPHY - Strict Identity Guidelines */
+  --font-heading: "ITC Avant Garde Gothic", "Avant Garde", "Century Gothic", system-ui, sans-serif;
+  --font-body: "Helvetica LT Std Light", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+  --font-sans: "Helvetica LT Std Light", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+  --font-display: "ITC Avant Garde Gothic", "Avant Garde", "Century Gothic", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* OFFICIAL BRAND PALETTE - Hexadecimal Color Codes (Strict) */
+  --color-rosa-primary: #F43F85;
+  --color-magenta-deep: #800060;
+  --color-pink-soft: #F0A2C5;
+  --color-teal-brand: #0094B6;
+  --color-canvas-pink: #F9E6EC;
+
+  /* Secondary colors for compatibility */
+  --color-rosa: #F43F85;
+  --color-deep-magenta: #800060;
+  --color-soft-pink: #F0A2C5;
+  --color-teal: #0094B6;
+  --color-fucsia: #F43F85;
+  --color-cyan: #0094B6;
+  --color-purpura: #800060;
+
+  /* Legacy brand colors (kept for compatibility) */
+  --color-brand-teal: #0d9488;
+  --color-brand-teal-light: #ccfbf1;
+  --color-brand-teal-hover: #0f766e;
+  --color-brand-blue: #0ea5e9;
+  --color-brand-blue-light: #e0f2fe;
+  --color-brand-blue-hover: #0284c7;
+  --color-brand-pink: #F43F85;
+  --color-brand-pink-light: #F0A2C5;
+  --color-brand-pink-hover: #D6156B;
+
+  --color-bento-bg: #f1f5f9;
+  --color-bento-card: #ffffff;
+  --color-bento-border: #e2e8f0;
+  --color-bento-dark: #0f172a;
+}
+
+/* === OFFICIAL BRAND TYPOGRAPHY APPLICATION === */
+body, html {
+  font-family: var(--font-body);
+  letter-spacing: 0.3px;
+  font-weight: 300;
+}
+
+h1, h2, h3, h4, h5, h6, .heading, .font-heading {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: var(--color-magenta-deep);
+}
+
+@media (prefers-color-scheme: dark) {
+  h1, h2, h3, h4, h5, h6, .heading, .font-heading {
+    color: var(--color-pink-soft);
+  }
+}
+
+/* === OFFICIAL COLOR UTILITIES (Strict Palette) === */
+/* Primary Rosa (Main Action Elements) */
+.text-rosa { color: #F43F85; }
+.bg-rosa { background-color: #F43F85; }
+.border-rosa { border-color: #F43F85; }
+.hover\:text-rosa:hover { color: #F43F85; }
+.hover\:bg-rosa:hover { background-color: #F43F85; }
+.hover\:border-rosa:hover { border-color: #F43F85; }
+
+/* Deep Magenta (Headers & Accents) */
+.text-deep-magenta { color: #800060; }
+.bg-deep-magenta { background-color: #800060; }
+.border-deep-magenta { border-color: #800060; }
+.hover\:text-deep-magenta:hover { color: #800060; }
+
+/* Soft Pink (Cards & Borders) */
+.text-soft-pink { color: #F0A2C5; }
+.bg-soft-pink { background-color: #F0A2C5; }
+.border-soft-pink { border-color: #F0A2C5; }
+.hover\:text-soft-pink:hover { color: #F0A2C5; }
+.hover\:bg-soft-pink:hover { background-color: #F0A2C5; }
+
+/* Teal Brand (Male Health Accent) */
+.text-teal-brand { color: #0094B6; }
+.bg-teal-brand { background-color: #0094B6; }
+.border-teal-brand { border-color: #0094B6; }
+.hover\:text-teal-brand:hover { color: #0094B6; }
+.hover\:bg-teal-brand:hover { background-color: #0094B6; }
+
+/* Canvas Pink (Section Backgrounds) */
+.bg-canvas-pink { background-color: #F9E6EC; }
+.text-canvas-pink { color: #F9E6EC; }
+
+/* Secondary aliases for compatibility */
+.text-fucsia { color: #F43F85; }
+.text-cyan { color: #0094B6; }
+.text-purpura { color: #800060; }
+.bg-fucsia { background-color: #F43F85; }
+.bg-canvas-pink { background-color: #F9E6EC; }
+.border-fucsia { border-color: #F43F85; }
+
+.dark .text-deep-magenta { color: #F0A2C5; }
+.dark .bg-canvas-pink { background-color: rgba(15, 23, 42, 0.5); }
+
+/* === COMPONENT STYLING (UI Elements) === */
+/* Card Component with Soft Pink Border */
+.card-brand {
+  border-radius: 1rem;
+  border: 2px solid #F0A2C5;
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: all 150ms ease-in-out;
+}
+
+.card-brand:hover {
+  border-color: #F43F85;
+  box-shadow: 0 8px 16px rgba(244, 63, 133, 0.12);
+}
+
+.dark .card-brand {
+  background-color: rgba(15, 23, 42, 0.8);
+  border-color: #F0A2C5;
+}
+
+/* Section Container with Canvas Pink Background */
+.section-brand {
+  background-color: #F9E6EC;
+  border-radius: 1.5rem;
+  padding: 2rem;
+  transition: all 200ms ease-in-out;
+}
+
+.dark .section-brand {
+  background-color: rgba(128, 0, 96, 0.1);
+}
+
+/* Button Brand Styling */
+.btn-brand-primary {
+  background-color: #F43F85;
+  color: white;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  border-radius: 1rem;
+  padding: 0.75rem 1.5rem;
+  transition: all 150ms ease-in-out;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-brand-primary:hover {
+  background-color: #D6156B;
+  box-shadow: 0 8px 16px rgba(244, 63, 133, 0.3);
+  transform: translateY(-2px);
+}
+
+.btn-brand-primary:active {
+  transform: translateY(0);
+}
+
+.btn-brand-secondary {
+  background-color: transparent;
+  color: #0094B6;
+  border: 2px solid #0094B6;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  border-radius: 1rem;
+  padding: 0.75rem 1.5rem;
+  transition: all 150ms ease-in-out;
+  cursor: pointer;
+}
+
+.btn-brand-secondary:hover {
+  background-color: #0094B6;
+  color: white;
+  box-shadow: 0 8px 16px rgba(0, 148, 182, 0.3);
+  transform: translateY(-2px);
+}
+
+/* === SMOOTH TRANSITIONS FOR INTERACTIVE ELEMENTS === */
+button, a, input, textarea, select, .interactive {
+  transition: all 150ms ease-in-out;
+}
+
+.smooth-transition {
+  transition: all 200ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Custom CSS Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Custom animations and helper classes */
+.bento-card {
+  background-color: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 1.5rem; /* rounded-3xl */
+  padding: 1.5rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.05);
+}
+
+.bento-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px -3px rgba(15, 23, 42, 0.05), 0 4px 6px -4px rgba(15, 23, 42, 0.05);
+  border-color: #cbd5e1;
+}
+
+.bento-grid-container {
+  display: grid;
+  gap: 1rem;
+}
+
+@keyframes pulse-slow {
+  0%, 100% {
+    opacity: 0.1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.2;
+    transform: scale(1.08);
+  }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 8s infinite ease-in-out;
+}
+
+/* Entrance animation used on hero content and quick-access cards */
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Scroll-reveal: toggled by the Reveal component via IntersectionObserver */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
